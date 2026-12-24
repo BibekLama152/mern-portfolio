@@ -32,7 +32,7 @@ const UnicornHome = () => {
       </picture>
 
       <p style={{ fontSize: '1.2rem', marginTop: '1rem' }}>
-        A full-stack portfolio app – please sign in or sign up to continue.
+        A full-stack portfolio app — explore my projects, services, and background.
       </p>
     </div>
   );
